@@ -1,160 +1,17 @@
-<!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Acceso exclusivo</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>* { font-family: Arial, sans-serif; }</style>
-</head>
-<body class="bg-gray-50 text-gray-900">
+MM — Descarga /* Reset & base */ :root{--accent:#ffb86b;--bg:#0b0f17;--card:#0f1722;--glass:rgba(255,255,255,0.04)} *{box-sizing:border-box}html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial} body{background:radial-gradient(ellipse at 10% 10%, rgba(255,184,107,0.06), transparent 10%), linear-gradient(180deg,#03050a 0%, #071126 100%);color:#e6eef8} .container{max-width:980px;margin:36px auto;padding:24px} /* header */ header{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px} .brand{display:flex;gap:12px;align-items:center} .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff6b6b);display:flex;align-items:center;justify-content:center;font-weight:700;color:#041027} h1{font-size:20px;margin:0} p.lead{margin:0;color:#9fb0d6} /* card */ .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:20px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)} .hero{display:grid;grid-template-columns:1fr 340px;gap:18px;align-items:center} .hero-left h2{margin:0 0 8px 0;font-size:26px} .meta{color:#9fb0d6;font-size:13px;margin-bottom:12px} /* preview box */ .preview{background:linear-gradient(180deg, rgba(4,10,20,0.5), rgba(0,0,0,0.2));padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)} .preview img{width:100%;height:180px;object-fit:cover;border-radius:8px} /* buttons */ .btn{display:inline-flex;gap:10px;align-items:center;padding:10px 14px;border-radius:10px;cursor:pointer;border:none;font-weight:600} .btn-primary{background:linear-gradient(90deg,var(--accent),#ff6b6b);color:#041027} .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#cfe6ff} .stats{display:flex;gap:12px;margin-top:10px} .stat{background:var(--glass);padding:8px 10px;border-radius:8px;font-size:13px;color:#d6e9ff} /* features */ .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px} .feature{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px} .feature h4{margin:0 0 6px 0} footer{margin-top:26px;color:#9fb0d6;font-size:13px;text-align:center} /* modal */ .modal-backdrop{position:fixed;inset:0;background:rgba(1,3,7,0.6);display:flex;align-items:center;justify-content:center;z-index:50;opacity:0;pointer-events:none;transition:all .18s} .modal-backdrop.show{opacity:1;pointer-events:auto} .modal{width:420px;background:linear-gradient(180deg,#071629,#02111a);border-radius:12px;padding:18px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 20px 40px rgba(2,6,23,0.7)} /* responsive */ @media (max-width:880px){ .hero{grid-template-columns:1fr} .features{grid-template-columns:repeat(2,1fr)} } @media (max-width:520px){ .features{grid-template-columns:1fr} } 
 
-  <header class="bg-white shadow p-4 flex justify-between">
-    <h1 class="text-xl font-bold">🎯 Acceso Exclusivo</h1>
-    <button id="open-sub-modal" class="bg-red-600 text-white px-4 py-2 rounded-lg font-semibold">Suscribirse</button>
-  </header>
+MM
 
-  <main class="max-w-2xl mx-auto p-6 text-center">
-    <h2 class="text-2xl font-bold mb-4">Sigue los pasos para descargar</h2>
-    <p class="mb-6">Debes suscribirte, dar like, unirte al grupo y al canal antes de continuar.</p>
-    <button id="open-gate" class="bg-red-600 text-white px-6 py-3 rounded-lg font-semibold">Suscribirse</button>
-  </main>
+MM — Página de descarga 
 
-  <!-- Modal -->
-  <div id="subscribe-modal" class="fixed inset-0 bg-black/70 hidden z-50 flex items-center justify-center">
-    <div class="bg-white rounded-xl shadow-xl max-w-md w-full p-6 text-center">
+Interfaz clon estilo "Mm" — personalizable y segura
 
-      <h3 class="text-xl font-bold mb-2">Verificación de pasos</h3>
-      <p class="text-sm text-gray-600 mb-4">Completa cada paso para desbloquear el siguiente.</p>
+Compartir <main class="card"> <section class="hero"> <div class="hero-left"> <h2>Descarga - Versión 1.0</h2> <div class="meta">Archivo: mm-release.7z • Tamaño: 15.3 MB • Versión: Stable</div> <p>Esta es una plantilla que replica la apariencia y funciones de la página que compartiste. Reemplaza el enlace de descarga por uno seguro y verificado.</p> <div style="margin-top:12px"> <button id="downloadBtn" class="btn btn-primary">Descargar ahora</button> <button id="previewBtn" class="btn btn-ghost">Ver detalles</button> </div> <div class="stats"> <div class="stat">📥 Descargas: <strong id="downloads">1,234</strong></div> <div class="stat">⭐ Rating: <strong id="rating">4.7</strong></div> <div class="stat">⏱ Subido: <strong>Sep 13, 2025</strong></div> </div> <div class="features" style="margin-top:14px"> <div class="feature"><h4>Interfaz</h4><p>Diseño responsivo y moderno.</p></div> <div class="feature"><h4>Seguridad</h4><p>Placeholder para comprobaciones de integridad.</p></div> <div class="feature"><h4>Compatibilidad</h4><p>Funciona en móvil y escritorio.</p></div> </div> </div> <aside class="preview"> <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="preview" /> <div style="display:flex;gap:8px;margin-top:10px"> <button id="copyLink" class="btn btn-ghost">Copiar enlace</button> <a id="infoLink" class="btn" href="#" style="background:transparent;color:#9fb0d6;text-decoration:none">Más info</a> </div> </aside> </section> </main> <footer class="card" style="margin-top:14px"> <p>⚠️ Nota: No alojes ni distribuyas software que infrinja reglas del juego o que ponga en riesgo la seguridad de los usuarios. Usa enlaces legítimos y analiza archivos antes de compartirlos.</p> </footer> 
 
-      <!-- Paso 1: Like -->
-      <div id="like-step">
-        <button id="open-video" class="bg-red-600 text-white px-5 py-3 rounded-lg font-semibold">Dar like al video</button>
-      </div>
+Detalles de descarga 
 
-      <!-- Paso 2: No soy un robot -->
-      <div id="robot-check" class="hidden mt-4">
-        <button id="not-robot" class="px-5 py-3 rounded-lg border-2 border-gray-500 font-semibold">No soy un robot</button>
-      </div>
+Preparando información...
 
-      <!-- Paso 3: Progreso -->
-      <div id="progress-area" class="hidden mt-4">
-        <p class="text-sm mb-2">Espera 7 segundos...</p>
-        <div class="w-full bg-gray-200 rounded-full h-3">
-          <div id="progress-bar" class="bg-green-600 h-3 w-0 rounded-full"></div>
-        </div>
-      </div>
+Cerrar Descargar seguro 
 
-      <!-- Paso 4: Grupo WhatsApp -->
-      <div id="whatsapp-area" class="hidden mt-4">
-        <p class="text-sm mb-2">Únete a nuestro grupo de WhatsApp:</p>
-        <a id="whatsapp-btn" href="https://chat.whatsapp.com/HkmNRGbee4x4hDOmCBNfAN?mode=ems_copy_c" target="_blank" rel="noopener" class="bg-green-600 text-white px-5 py-3 rounded-lg font-semibold inline-block">Unirme al grupo</a>
-        <div class="mt-4 hidden" id="continue-wrapper">
-          <button id="continue-btn" class="bg-blue-600 text-white px-5 py-3 rounded-lg font-semibold">Seguir</button>
-        </div>
-      </div>
-
-      <!-- Paso 5: Canal de contraseñas -->
-      <div id="channel-area" class="hidden mt-4">
-        <p class="text-sm mb-2">Únete a nuestro canal de contraseñas:</p>
-        <a id="channel-btn" href="https://whatsapp.com/channel/0029VbBBxkN1yT20bpPJnU23" target="_blank" rel="noopener" class="bg-purple-600 text-white px-5 py-3 rounded-lg font-semibold inline-block">Unirme al canal</a>
-        <div class="mt-4 hidden" id="channel-continue-wrapper">
-          <button id="channel-continue-btn" class="bg-blue-600 text-white px-5 py-3 rounded-lg font-semibold">Seguir</button>
-        </div>
-      </div>
-
-      <!-- Paso 6: Descargar -->
-      <div id="download-area" class="hidden mt-4">
-        <p class="text-sm mb-2">¡Listo! Ahora puedes descargar:</p>
-        <a id="download-link" href="#" target="_blank" rel="noopener" class="bg-green-600 text-white px-5 py-3 rounded-lg font-semibold inline-block">Descargar ahora</a>
-      </div>
-
-    </div>
-  </div>
-
-  <script>
-    // Mantener el canal como pediste
-    const CHANNEL_URL = "https://www.youtube.com/@jk-trick2625";
-    // Video que quieres que abran para dar like
-    const VIDEO_URL   = "https://youtu.be/hrByMeaD9iY?si=4qssZZghQXWrfRRF";
-
-    // MARCADOR: reemplaza SOLO EN TU COPIA si el archivo es legal/seguro.
-    const DOWNLOAD_URL = "DOWNLOAD_URL_HERE";
-
-    const modal = document.getElementById('subscribe-modal');
-    const openGateBtn = document.getElementById('open-gate');
-    const openVideoBtn = document.getElementById('open-video');
-    const robotCheck = document.getElementById('robot-check');
-    const notRobotBtn = document.getElementById('not-robot');
-    const progressArea = document.getElementById('progress-area');
-    const progressBar = document.getElementById('progress-bar');
-    const whatsappArea = document.getElementById('whatsapp-area');
-    const whatsappBtn = document.getElementById('whatsapp-btn');
-    const continueWrapper = document.getElementById('continue-wrapper');
-    const continueBtn = document.getElementById('continue-btn');
-    const channelArea = document.getElementById('channel-area');
-    const channelBtn = document.getElementById('channel-btn');
-    const channelContinueWrapper = document.getElementById('channel-continue-wrapper');
-    const channelContinueBtn = document.getElementById('channel-continue-btn');
-    const downloadArea = document.getElementById('download-area');
-    const downloadLink = document.getElementById('download-link');
-
-    // Asigna el href del botón de descarga SOLO si has reemplazado 
-    const DOWNLOAD_URL = "https://www.mediafire.com/file/j8kmkmd2jynmko6/97%+.7z/file";
-    } else {
-      downloadLink.href = "#";
-      downloadLink.title = "Sustituye DOWNLOAD_URL_HERE por tu enlace de descarga si es seguro";
-    }
-
-    function showModal(){ modal.classList.remove('hidden'); }
-
-    openGateBtn.addEventListener('click', () => { 
-      showModal(); 
-      window.open(CHANNEL_URL, '_blank', 'noopener'); 
-    });
-
-    document.getElementById('open-sub-modal').addEventListener('click', () => { 
-      showModal(); 
-      window.open(CHANNEL_URL, '_blank', 'noopener'); 
-    });
-
-    openVideoBtn.addEventListener('click', () => {
-      window.open(VIDEO_URL, '_blank', 'noopener'); 
-      robotCheck.classList.remove('hidden');
-    });
-
-    notRobotBtn.addEventListener('click', () => {
-      robotCheck.classList.add('hidden');
-      progressArea.classList.remove('hidden');
-      let progress = 0;
-      const interval = setInterval(() => {
-        progress += 1;
-        progressBar.style.width = progress + '%';
-        if(progress >= 100){
-          clearInterval(interval);
-          progressArea.classList.add('hidden');
-          whatsappArea.classList.remove('hidden');
-        }
-      }, 70);
-    });
-
-    whatsappBtn.addEventListener('click', () => {
-      continueWrapper.classList.remove('hidden');
-    });
-
-    continueBtn.addEventListener('click', () => {
-      whatsappArea.classList.add('hidden');
-      channelArea.classList.remove('hidden');
-    });
-
-    channelBtn.addEventListener('click', () => {
-      channelContinueWrapper.classList.remove('hidden');
-    });
-
-    channelContinueBtn.addEventListener('click', () => {
-      channelArea.classList.add('hidden');
-      downloadArea.classList.remove('hidden');
-    });
-  </script>
-</body>
-</html>
+// ----- CONFIG ----- // REEMPLAZA este enlace por tu enlace seguro. NO uses enlaces a hacks/cheats. const DOWNLOAD_LINK = 'YOUR_SAFE_DOWNLOAD_LINK_HERE'; const DOWNLOAD_NAME = 'mm-release.7z'; // ------------------ const downloadBtn = document.getElementById('downloadBtn'); const modalBackdrop = document.getElementById('modalBackdrop'); const modalText = document.getElementById('modalText'); const modalDownload = document.getElementById('modalDownload'); const closeModal = document.getElementById('closeModal'); const copyLink = document.getElementById('copyLink'); const downloadsEl = document.getElementById('downloads'); // Simula incremento de descargas y manejo del enlace let downloads = parseInt(downloadsEl.textContent.replace(/,/g,''),10) || 0; function openModal(){ modalText.textContent = 'Tamaño: 15.3 MB\nFormato: 7z\nEnlace seguro está configurado.'; modalDownload.href = DOWNLOAD_LINK; modalDownload.download = DOWNLOAD_NAME; modalBackdrop.classList.add('show'); } function closeModalFn(){ modalBackdrop.classList.remove('show'); } downloadBtn.addEventListener('click', ()=>{ if(!DOWNLOAD_LINK || DOWNLOAD_LINK === 'YOUR_SAFE_DOWNLOAD_LINK_HERE'){ alert('Error: enlace de descarga no configurado. Edita la variable DOWNLOAD_LINK en el código y coloca un enlace seguro.'); return; } // registrar descarga simulada downloads += 1; downloadsEl.textContent = downloads.toLocaleString(); // iniciar descarga (navegador) - abrir en nueva pestaña para respetar CORS const a = document.createElement('a'); a.href = DOWNLOAD_LINK; a.download = DOWNLOAD_NAME; a.target = '_blank'; document.body.appendChild(a); a.click(); a.remove(); }); document.getElementById('previewBtn').addEventListener('click', openModal); closeModal.addEventListener('click', closeModalFn); modalBackdrop.addEventListener('click',(e)=>{ if(e.target === modalBackdrop) closeModalFn(); }); copyLink.addEventListener('click', ()=>{ const text = DOWNLOAD_LINK === 'YOUR_SAFE_DOWNLOAD_LINK_HERE' ? window.location.href : DOWNLOAD_LINK; navigator.clipboard.writeText(text).then(()=>{ alert('Enlace copiado al portapapeles'); }).catch(()=>{ alert('No se pudo copiar automáticamente. Selecciona y copia manualmente.'); }); }); // compartir (Web Share API o copiar url) document.getElementById('shareBtn').addEventListener('click', async ()=>{ const shareData = {title: document.title, text: 'Mira esta descarga', url: window.location.href}; try{ if(navigator.share) await navigator.share(shareData); else{ await navigator.clipboard.writeText(window.location.href); alert('Enlace copiado al portapapeles'); } }catch(e){ console.log(e); alert('Compartir cancelado'); } }); // pequeño toque: cambiar imagen aleatoria (function setRandomImage(){ const imgs = [ 'https://images.unsplash.com/photo-1605902711622-cfb43c44367e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1', 'https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=2' ]; document.querySelector('.preview img').src = imgs[Math.floor(Math.random()*imgs.length)]; })(); 
